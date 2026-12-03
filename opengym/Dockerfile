@@ -1,6 +1,6 @@
 # Wraps the two upstream images in one container. Nothing from upstream is copied into this
 # repository: the device pulls the published images and this file only rearranges them.
-ARG OPENGYM_VERSION=1.4.5
+ARG OPENGYM_VERSION=1.4.6
 
 # Renders upstream's own nginx config inside the web image, where its CSP (with the per-release
 # script hash) is in the environment, with the two changes ingress needs.
