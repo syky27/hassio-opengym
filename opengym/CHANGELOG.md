@@ -3,6 +3,10 @@
 App versions follow openGym's. What changed in openGym itself:
 https://github.com/DuarteSantos8/openGym/releases
 
+## 1.4.7
+
+- openGym 1.4.7: https://github.com/DuarteSantos8/openGym/releases/tag/v1.4.7
+
 ## 1.4.6
 
 - openGym 1.4.6: https://github.com/DuarteSantos8/openGym/releases/tag/v1.4.6
